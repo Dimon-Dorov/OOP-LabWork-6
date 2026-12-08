@@ -1,0 +1,8 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="TimeDll/TimeDll.vcxproj" />
+  <Project Path="TimeDLL_lab6/TimeDLL_lab6.vcxproj" />
+</Solution>
